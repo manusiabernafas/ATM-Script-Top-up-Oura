@@ -1,0 +1,9 @@
+[08-May-2023 13:14:04 Asia/Jakarta] PHP Warning:  require_once(../mainconfig.php): failed to open stream: No such file or directory in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:14:04 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required '../mainconfig.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:06 Asia/Jakarta] PHP Warning:  require_once(../../mainconfig.php): failed to open stream: No such file or directory in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:06 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required '../../mainconfig.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:38 Asia/Jakarta] PHP Warning:  require_once(../../mainconfig.php): failed to open stream: No such file or directory in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:38 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required '../../mainconfig.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:42 Asia/Jakarta] PHP Warning:  require_once(../../mainconfig.php): failed to open stream: No such file or directory in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[08-May-2023 13:18:42 Asia/Jakarta] PHP Fatal error:  require_once(): Failed opening required '../../mainconfig.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/look9102/public_html/lynchstore/lib/dana.php on line 2
+[18-May-2023 23:12:26 Asia/Jakarta] [DANA] [] Parameter INVALID SIGN OR PKG ID.

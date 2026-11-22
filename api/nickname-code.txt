@@ -1,0 +1,30 @@
+
+/* Ceknickname yang tersedia:
+	- Mobile Legends : mobile-legend
+	- Bigo Live : bigo-live
+	- Honkai Impact : honkai-impact
+	- Dana : dana
+	- Gopay : gopay
+	- Ovo : ovo
+	- Shopeepay : shopee-pay
+	- I.Saku : isaku
+	- Light of Thel : light-of-thel
+	- LinkAja : link-aja
+	- Nimo Tv : nimo
+	- Supersus : supersus
+	- Sausage : sausage
+	- One Punch Man : one-punch-man
+	- Hago : hago
+	- Zepeto : zepeto
+	- Lords Mobile : lord-mobile
+	- Speed Drifters : speed-drifters
+	- Valorant : valorant
+	- Higgs Domino : higgs-domino
+	- Dragon Raja : dragon-raja
+	- Free Fire : free-fire
+	- 8 Ball Pool : 8-ball-pool
+	- Arena of Valor : arena-of-valor
+	- Call of Duty MOBILE : call-of-duty
+	- Genshin Impact : genshin-impact | server : 'Asia', 'America', 'Europe', 'China'
+	- Life After : life-after | server : '500001','500002','500003','500004','500005','500006','500007','500008','50000','510001','510002','520001','520002','520003','520004','520005','520005','520006','520007','520008','520009','520010'
+*/

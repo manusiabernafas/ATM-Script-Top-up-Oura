@@ -1,0 +1,8 @@
+[20-May-2023 09:21:40 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'V7t' (T_STRING), expecting ')' in /home/look9102/public_html/tsst.php on line 2
+[20-May-2023 09:26:56 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'hY7NCoJAFIVf5SQu5tIUzVpc9hxSeq' (T_STRING), expecting ')' in /home/look9102/public_html/tsst.php on line 3
+[20-May-2023 09:27:36 Asia/Jakarta] PHP Warning:  gzinflate(): data error in /home/look9102/public_html/tsst.php on line 2
+[20-May-2023 09:27:38 Asia/Jakarta] PHP Warning:  gzinflate(): data error in /home/look9102/public_html/tsst.php on line 2
+[20-May-2023 09:28:13 Asia/Jakarta] PHP Warning:  gzinflate(): data error in /home/look9102/public_html/tsst.php on line 2
+[20-May-2023 09:28:14 Asia/Jakarta] PHP Warning:  gzinflate(): data error in /home/look9102/public_html/tsst.php on line 2
+[26-May-2023 19:06:08 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'DULU' (T_STRING) in /home/look9102/public_html/maintenance.php on line 2
+[26-May-2023 19:06:10 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'DULU' (T_STRING) in /home/look9102/public_html/maintenance.php on line 2

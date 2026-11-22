@@ -1,0 +1,23 @@
+[17-May-2023 12:57:18 Asia/Jakarta] PHP Parse error:  syntax error, unexpected end of file, expecting ';' or ',' in /home/look9102/public_html/lynchstore/lib/games/get-detail1.php on line 34
+[17-May-2023 13:00:47 Asia/Jakarta] PHP Parse error:  syntax error, unexpected '$ch' (T_VARIABLE) in /home/look9102/public_html/lynchstore/lib/games/get-detail1.php on line 36
+[17-May-2023 13:00:49 Asia/Jakarta] PHP Parse error:  syntax error, unexpected '$ch' (T_VARIABLE) in /home/look9102/public_html/lynchstore/lib/games/get-detail1.php on line 36
+[17-May-2023 13:13:07 Asia/Jakarta] PHP Parse error:  syntax error, unexpected end of file, expecting ';' or ',' in /home/look9102/public_html/lynchstore/lib/games/get-detail1.php on line 45
+[17-May-2023 13:13:08 Asia/Jakarta] PHP Parse error:  syntax error, unexpected end of file, expecting ';' or ',' in /home/look9102/public_html/lynchstore/lib/games/get-detail1.php on line 45
+[09-Jul-2023 22:41:53 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[13-Jul-2023 01:14:17 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[13-Jul-2023 10:55:49 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[16-Jul-2023 06:09:05 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[16-Jul-2023 06:10:33 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[16-Jul-2023 06:10:50 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[16-Jul-2023 06:16:02 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[16-Jul-2023 20:45:28 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[20-Aug-2023 00:55:29 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[20-Aug-2023 00:56:14 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[02-Sep-2023 00:30:48 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[02-Sep-2023 00:30:54 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[09-Sep-2023 17:48:52 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[09-Sep-2023 17:49:23 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[09-Sep-2023 17:51:33 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[13-Sep-2023 05:00:58 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[19-Sep-2023 23:20:09 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
+[19-Sep-2023 23:24:42 Asia/Jakarta] PHP Notice:  Undefined variable: data in /home1/digiolsh/public_html/lynchstore/lib/games/get-detail1.php on line 30
